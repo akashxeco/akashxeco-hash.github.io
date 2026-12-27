@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 44" width="1000" height="44" role="presentation" aria-hidden="true">
+  <line x1="48" y1="22" x2="452" y2="22" stroke="#DCD5C7" stroke-width="0.9"/>
+  <line x1="548" y1="22" x2="952" y2="22" stroke="#DCD5C7" stroke-width="0.9"/>
+  <circle cx="464" cy="22" r="1.6" fill="#A68B58"/>
+  <circle cx="536" cy="22" r="1.6" fill="#A68B58"/>
+  <circle cx="500" cy="22" r="11" fill="none" stroke="#C9D3DF" stroke-width="0.75"/>
+  <polygon points="500.00,13.80 500.69,20.34 502.90,19.10 501.66,21.31 508.20,22.00 501.66,22.69 502.90,24.90 500.69,23.66 500.00,30.20 499.31,23.66 497.10,24.90 498.34,22.69 491.80,22.00 498.34,21.31 497.10,19.10 499.31,20.34" fill="#17263F"/>
+  <circle cx="500" cy="22" r="1.2" fill="#A68B58"/>
+</svg>

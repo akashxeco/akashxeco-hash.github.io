@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUREUM — The Grand Collection of English Heritage</title>
+  <meta name="description" content="A personal digital celebration of English civilisation, literature, language, architecture, history, art, music, and traditions — inspired by John Milton's Paradise Lost." />
+  <meta property="og:title" content="AUREUM — The Grand Collection of English Heritage" />
+  <meta property="og:description" content="An exploration of the literature, language, art, architecture, and traditions that have shaped England's cultural inheritance." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="progress-rail" aria-hidden="true"><div class="progress-rail__bar" id="progress-bar"></div></div>
+
+  <!-- Sticky Editorial Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="AUREUM Home">
+        <svg class="brand__star" viewBox="0 0 24 24" aria-hidden="true">
+          <polygon points="12,1 14,9 22,12 14,15 12,23 10,15 2,12 10,9" fill="#17263F"/>
+          <circle cx="12" cy="12" r="2" fill="#A68B58"/>
+        </svg>
+        <span>AUREUM</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary sections">
+        <a href="#milton">Milton</a>
+        <a href="#literature">Literature</a>
+        <a href="#language">Language</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#history">History</a>
+        <a href="#traditions">Traditions</a>
+        <a href="#art-music">Art &amp; Music</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile sections">
+    <a href="#milton">The Miltonic Collection</a>
+    <a href="#literature">Grand Literary Archive</a>
+    <a href="#language">Evolution of English</a>
+    <a href="#architecture">Architecture &amp; Places</a>
+    <a href="#history">Historical Collection</a>
+    <a href="#traditions">Customs &amp; Traditions</a>
+    <a href="#art-music">Art &amp; Music</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- ============================================================
+         OPENING HERO — Museum Arrival
+         ============================================================ -->
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="hero__folio">Personal Cultural Collection &nbsp;·&nbsp; Curated by Akash Gupta &nbsp;·&nbsp; MMXXVI</p>
+        <h1 class="hero__title">AUREUM</h1>
+        <p class="hero__subtitle">The Grand Collection of English Heritage</p>
+        <p class="hero__statement">A personal exploration of the literature, language, history, architecture, art, and traditions that have shaped England’s cultural inheritance.</p>
+        <div class="hero__actions">
+          <a class="btn-primary" href="#milton">Enter the Collection</a>
+          <a class="btn-ghost" href="#literature">Literary Archive</a>
+        </div>
+
+        <figure class="plate hero__plate" data-lightbox="assets/hero-plains-of-heaven.jpg" data-title="The Plains of Heaven" data-meta="John Martin (1851–1853) · Tate Britain, London · Public Domain">
+          <div class="plate__frame">
+            <img src="assets/hero-plains-of-heaven.jpg" alt="The Plains of Heaven (1851–1853) by John Martin — luminous celestial landscape of clouds, blue waters, and white-robed figures in the Miltonic tradition" />
+          </div>
+          <figcaption class="plate__caption">
+            <span class="plate__title">The Plains of Heaven</span>
+            <span class="plate__meta">John Martin, 1851–1853 · Tate Britain · Public Domain</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EDITORIAL PRELUDE
+         ============================================================ -->
+    <section class="section-band section-band--ivory">
+      <div class="container prelude reveal">
+        <blockquote class="prelude__epigraph">
+          <p>“What in me is dark<br />Illumin, what is low raise and support.”</p>
+          <cite>John Milton · Paradise Lost, Book I (1667)</cite>
+        </blockquote>
+        <div class="prelude__prose">
+          <p class="eyebrow">Prelude to the Collection</p>
+          <p><strong>AUREUM</strong> is an independent cultural archive dedicated to the long continuity of English civilisation — from the alliterative music of Anglo-Saxon halls and illuminated medieval manuscripts, through the luminous vaulting of Gothic cathedrals and the cosmic blank verse of John Milton, to the landscape gardens, choral traditions, and realist prose that still shape English thought.</p>
+          <p>This is a personal scholarly collection curated by <strong>Akash Gupta</strong>, not an official museum, university, or government institution. Every plate presented across these rooms is drawn from verified public-domain or open-access collections, arranged with restraint so the works themselves speak clearly.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE MILTONIC COLLECTION (Midnight Navy Feature Room)
+         ============================================================ -->
+    <section class="section-band section-band--navy" id="milton">
+      <div class="container milton-feature">
+        <div class="reveal">
+          <p class="eyebrow eyebrow--light">Exhibition I &nbsp;·&nbsp; Central Literary Room</p>
+          <h2 class="section-title section-title--light">The Miltonic Collection</h2>
+          <hr class="rule-gold rule-gold--left" />
+          <p class="section-intro section-intro--light">At the philosophical heart of AUREUM stands <strong>John Milton (1608–1674)</strong> — scholar, polemicist, and Early Modern English epic poet who bound classical cosmology, moral liberty, and soaring blank verse into an enduring architecture of the imagination.</p>
+
+          <div class="milton-works">
+            <div class="milton-work">
+              <span class="milton-work__year">1667 / 1674</span>
+              <div>
+                <h3 class="milton-work__title">Paradise Lost</h3>
+                <p class="milton-work__desc">Cosmic epic in unrhymed blank verse (ten books in 1667; twelve in 1674) recounting the Fall of the rebel angels and the expulsion from Eden.</p>
+              </div>
+            </div>
+            <div class="milton-work">
+              <span class="milton-work__year">1671</span>
+              <div>
+                <h3 class="milton-work__title">Paradise Regained</h3>
+                <p class="milton-work__desc">Brief, austere four-book sequel meditating on temptation in the wilderness, quiet fortitude, and inward sovereignty over worldly power.</p>
+              </div>
+            </div>
+            <div class="milton-work">
+              <span class="milton-work__year">1644</span>
+              <div>
+                <h3 class="milton-work__title">Areopagitica</h3>
+                <p class="milton-work__desc">Landmark Early Modern prose defence of unlicensed printing and disciplined liberty of inquiry: “a good Booke is the pretious life-blood of a master spirit.”</p>
+              </div>
+            </div>
+            <div class="milton-work">
+              <span class="milton-work__year">1637 / 1638</span>
+              <div>
+                <h3 class="milton-work__title">Lycidas</h3>
+                <p class="milton-work__desc">Luminous pastoral elegy mourning Edward King — transforming classical grief into a meditation on poetic vocation, mortality, and renewal.</p>
+              </div>
+            </div>
+            <div class="milton-work">
+              <span class="milton-work__year">1671</span>
+              <div>
+                <h3 class="milton-work__title">Samson Agonistes</h3>
+                <p class="milton-work__desc">Severe closet tragedy modelled on Greek drama, exploring blindness, patience, guilt, and moral awakening in late seventeenth-century England.</p>
+              </div>
+            </div>
+          </div>
+
+          <a class="editorial-link editorial-link--light" href="#language">Examine Early Modern English →</a>
+        </div>
+
+        <div class="milton-plates reveal">
+          <figure class="plate plate--navy" data-lightbox="assets/milton-dore-plate.jpg" data-title="Illustration to Paradise Lost" data-meta="Gustave Doré (1866) · Classical Engraving · Public Domain">
+            <div class="plate__frame"><img src="assets/milton-dore-plate.jpg" alt="Gustave Doré engraved plate illustrating John Milton's Paradise Lost" loading="lazy" /></div>
+            <figcaption class="plate__caption">
+              <span class="plate__title">Paradise Lost</span>
+              <span class="plate__meta">Gustave Doré, 1866</span>
+            </figcaption>
+          </figure>
+          <figure class="plate plate--navy" data-lightbox="assets/science-cellarius.jpg" data-title="Scenographia Systematis Copernicani" data-meta="Andreas Cellarius · Harmonia Macrocosmica (1660) · Public Domain">
+            <div class="plate__frame"><img src="assets/science-cellarius.jpg" alt="Andreas Cellarius celestial engraving from Harmonia Macrocosmica (1660)" loading="lazy" /></div>
+            <figcaption class="plate__caption">
+              <span class="plate__title">Harmonia Macrocosmica</span>
+              <span class="plate__meta">Cellarius, 1660</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE GRAND LITERARY ARCHIVE
+         ============================================================ -->
+    <section class="section-band" id="literature">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Exhibition II &nbsp;·&nbsp; Literary Canon</p>
+          <h2 class="section-title">The Grand Literary Archive</h2>
+          <p class="section-intro">From Anglo-Saxon heroic halls and medieval pilgrimages to Elizabethan tragedy, Restoration epic, and the lucid irony of the English novel. Select any folio note for biography, historical context, and authentic textual excerpts.</p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Filter literary collection">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true" type="button">All Periods</button>
+          <button class="filter-btn" data-filter="medieval" aria-pressed="false" type="button">Origin &amp; Medieval</button>
+          <button class="filter-btn" data-filter="renaissance" aria-pressed="false" type="button">English Renaissance</button>
+          <button class="filter-btn" data-filter="masters" aria-pressed="false" type="button">Later Masters</button>
+        </div>
+
+        <div class="literary-grid" id="literary-grid"></div>
+
+        <div class="authors-index" id="authors-index-wrap">
+          <p class="eyebrow eyebrow--muted" style="text-align:center;">Extended Canon Index</p>
+          <div class="authors-index__grid" id="authors-directory"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><img class="svg-divider" src="assets/aureum-divider.svg" alt="" /></div>
+
+    <!-- ============================================================
+         THE EVOLUTION OF THE ENGLISH LANGUAGE
+         ============================================================ -->
+    <section class="section-band section-band--ivory" id="language">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Exhibition III &nbsp;·&nbsp; Philology &amp; Manuscripts</p>
+          <h2 class="section-title">The Evolution of the English Language</h2>
+          <p class="section-intro">More than fifteen centuries of grammatical transformation, conquest, printing, and poetic invention — arranged across four distinct historical strata.</p>
+        </header>
+
+        <div class="lang-timeline-wrap reveal">
+          <img src="assets/aureum-language-timeline.svg" alt="Timeline of the Evolution of the English Language: Old English, Middle English, Early Modern English, and Modern English" />
+        </div>
+
+        <div class="lang-tabs" id="lang-tabs" role="tablist" aria-label="Historical periods of the English language"></div>
+        <div class="lang-panel" id="lang-panel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE ARCHITECTURAL COLLECTION
+         ============================================================ -->
+    <section class="section-band" id="architecture">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Exhibition IV &nbsp;·&nbsp; Stone, Glass &amp; Landscape</p>
+          <h2 class="section-title">The Architectural Collection</h2>
+          <p class="section-intro">Gothic cathedrals, collegiate quadrangles, medieval castles, country estates, and classical landscape gardens that define the visual grammar of historic England.</p>
+        </header>
+
+        <div class="arch-grid" id="arch-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE HISTORICAL COLLECTION
+         ============================================================ -->
+    <section class="section-band section-band--parchment" id="history">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Exhibition V &nbsp;·&nbsp; Chronology</p>
+          <h2 class="section-title">The Historical Collection</h2>
+          <p class="section-intro">Nine enduring chapters tracing England from Anglo-Saxon kingdoms and Norman stoneworks through the Tudor Renaissance, Stuart science, Georgian elegance, and Victorian modernity.</p>
+        </header>
+
+        <div class="lang-timeline-wrap reveal">
+          <img src="assets/aureum-history-timeline.svg" alt="Historical timeline of England from Anglo-Saxon to Modern England" />
+        </div>
+
+        <div class="history-grid" id="history-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CUSTOMS, TRADITIONS & DAILY LIFE
+         ============================================================ -->
+    <section class="section-band" id="traditions">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Exhibition VI &nbsp;·&nbsp; Living Culture</p>
+          <h2 class="section-title">Customs, Traditions &amp; Daily Life</h2>
+          <p class="section-intro">Ceremony, domestic ritual, scholarship, landscape, and civic memory — noting their origins and evolution with careful historical honesty.</p>
+        </header>
+
+        <p class="tradition-note reveal"><strong>Note on cultural distinction:</strong> Throughout AUREUM, specifically <em>English</em> traditions (such as Morris dancing, East Anglian folk airs, and Cotswold parish heritage) are distinguished from practices that grew across wider <em>British</em> civic and domestic life (such as parliamentary state ritual or Victorian afternoon tea).</p>
+
+        <div class="traditions-grid" id="traditions-grid"></div>
+      </div>
+    </section>
+
+    <div class="container"><img class="svg-divider" src="assets/aureum-divider.svg" alt="" /></div>
+
+    <!-- ============================================================
+         ART, MUSIC & AESTHETIC HERITAGE
+         ============================================================ -->
+    <section class="section-band section-band--ivory" id="art-music">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Exhibition VII &nbsp;·&nbsp; Fine Art, Illumination &amp; Sound</p>
+          <h2 class="section-title">Art, Music &amp; Aesthetic Heritage</h2>
+          <p class="section-intro">From Northumbrian manuscript illumination and Pre-Raphaelite precision to English Romantic landscapes and the unbroken resonance of Cathedral Evensong.</p>
+        </header>
+
+        <div class="art-grid" id="art-grid"></div>
+
+        <div class="music-layout">
+          <div>
+            <p class="eyebrow">Musical Exhibition</p>
+            <h3 class="section-title" style="font-size:clamp(1.75rem,2.6vw,2.35rem);">Composers, Choirs &amp; Folk Airs</h3>
+            <div class="music-list" id="music-list"></div>
+          </div>
+          <div class="music-portraits reveal">
+            <figure class="plate" data-lightbox="assets/music-purcell.jpg" data-title="Henry Purcell (1659–1695)" data-meta="Portrait after John Closterman · Public Domain">
+              <div class="plate__frame"><img src="assets/music-purcell.jpg" alt="Portrait of composer Henry Purcell" loading="lazy" /></div>
+              <figcaption class="plate__caption">
+                <span class="plate__title">Henry Purcell</span>
+                <span class="plate__meta">1659–1695</span>
+              </figcaption>
+            </figure>
+            <figure class="plate" data-lightbox="assets/music-elgar.jpg" data-title="Sir Edward Elgar (1857–1934)" data-meta="National Portrait Gallery bust · CC BY-SA 4.0">
+              <div class="plate__frame"><img src="assets/music-elgar.jpg" alt="Bust of composer Sir Edward Elgar" loading="lazy" /></div>
+              <figcaption class="plate__caption">
+                <span class="plate__title">Edward Elgar</span>
+                <span class="plate__meta">1857–1934</span>
+              </figcaption>
+            </figure>
+            <figure class="plate" style="grid-column:span 2;" data-lightbox="assets/art-burnejones-angel.jpg" data-title="An Angel Playing a Flageolet" data-meta="Sir Edward Burne-Jones (1878) · Sudley House · Public Domain">
+              <div class="plate__frame" style="aspect-ratio:4/3;"><img src="assets/art-burnejones-angel.jpg" alt="An Angel Playing a Flageolet (1878) by Sir Edward Burne-Jones" style="object-position:center 28%;" loading="lazy" /></div>
+              <figcaption class="plate__caption">
+                <span class="plate__title">An Angel Playing a Flageolet</span>
+                <span class="plate__meta">Edward Burne-Jones, 1878</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Colophon / Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">AUREUM</p>
+          <p class="footer-sub">The Grand Collection of English Heritage</p>
+          <p style="font-family:var(--font-sans);font-size:0.84rem;line-height:1.62;color:#5c5c5c;max-width:44ch;margin:0;">A personal cultural archive curated by <strong>Akash Gupta</strong>. Inspired by classical editorial craft, great libraries, Renaissance art, and John Milton’s <em>Paradise Lost</em>. Not affiliated with any museum, university, or official institution.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Exhibitions</h4>
+          <ul class="footer-links">
+            <li><a href="#milton">The Miltonic Collection</a></li>
+            <li><a href="#literature">Grand Literary Archive</a></li>
+            <li><a href="#language">Evolution of English</a></li>
+            <li><a href="#architecture">Architectural Collection</a></li>
+            <li><a href="#history">Historical Collection</a></li>
+            <li><a href="#traditions">Customs &amp; Traditions</a></li>
+            <li><a href="#art-music">Art &amp; Music</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Archive &amp; Contact</h4>
+          <ul class="footer-links">
+            <li><a href="https://github.com/akashxeco-hash" target="_blank" rel="noopener">GitHub Profile</a></li>
+            <li><a href="https://github.com/akashxeco-hash/akashxeco-hash/blob/main/ATTRIBUTIONS.md" target="_blank" rel="noopener">Full Provenance &amp; Licences</a></li>
+            <li><a href="https://github.com/akashxeco-hash/albion-heritage-atlas" target="_blank" rel="noopener">Albion Heritage Atlas</a></li>
+            <li><a href="mailto:akashxeco@gmail.com">akashxeco@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© MMXXVI Akash Gupta · Personal Cultural Collection</span>
+        <span>Verified Public Domain &amp; Open-Access Imagery · Wikimedia Commons</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reading Room Modal -->
+  <div class="modal-backdrop" id="reading-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Literary Folio Note">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close folio note">×</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Keyboard-Accessible Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Artwork Viewer">
+    <button class="lightbox__btn lightbox__close" id="lb-close" type="button" aria-label="Close viewer">×</button>
+    <button class="lightbox__btn lightbox__prev" id="lb-prev" type="button" aria-label="Previous artwork">‹</button>
+    <img id="lb-img" alt="" />
+    <div class="lightbox__caption">
+      <p class="lightbox__title" id="lb-title"></p>
+      <p class="lightbox__meta" id="lb-meta"></p>
+    </div>
+    <button class="lightbox__btn lightbox__next" id="lb-next" type="button" aria-label="Next artwork">›</button>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

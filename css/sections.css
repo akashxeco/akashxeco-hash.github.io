@@ -1,0 +1,784 @@
+/* ==========================================================================
+   AUREUM — Section Architectures
+   ========================================================================== */
+
+/* HERO — Museum Arrival */
+.hero {
+  padding: calc(var(--nav-height) + clamp(3rem, 6vw, 5.5rem)) 0 clamp(3.5rem, 7vw, 6rem);
+  background: var(--porcelain);
+  text-align: center;
+}
+
+.hero__folio {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--muted-grey);
+  margin: 0 0 1.4rem;
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: 0.2em;
+  text-indent: 0.2em;
+  color: var(--midnight-navy);
+  margin: 0;
+}
+
+.hero__subtitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  margin: 1.35rem auto 1.65rem;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--royal-blue);
+}
+
+.hero__subtitle::before,
+.hero__subtitle::after {
+  content: '';
+  width: clamp(28px, 6vw, 72px);
+  height: 1px;
+  background: var(--hairline);
+}
+
+.hero__statement {
+  font-family: var(--font-serif);
+  font-size: clamp(1.18rem, 1.8vw, 1.42rem);
+  font-style: italic;
+  color: #363636;
+  max-width: 58ch;
+  margin: 0 auto 2.2rem;
+  line-height: 1.56;
+}
+
+.hero__actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  margin-bottom: clamp(2.8rem, 5vw, 4.25rem);
+}
+
+.hero__plate {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.hero__plate .plate__frame {
+  aspect-ratio: 16 / 10;
+}
+
+/* EDITORIAL PRELUDE */
+.prelude {
+  display: grid;
+  grid-template-columns: 1fr 1.65fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.prelude__epigraph {
+  border-left: 2px solid var(--antique-gold);
+  padding-left: 1.5rem;
+  margin: 0;
+}
+
+.prelude__epigraph p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.5rem;
+  line-height: 1.46;
+  color: var(--midnight-navy);
+  margin: 0 0 0.75rem;
+}
+
+.prelude__epigraph cite {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-grey);
+}
+
+.prelude__prose p {
+  margin: 0 0 1.25rem;
+  max-width: 64ch;
+  color: #2f2f2f;
+}
+
+.prelude__prose p:last-child { margin-bottom: 0; }
+
+/* MILTONIC FEATURE (Midnight Navy Exhibition Room) */
+.milton-feature {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2.25rem, 5vw, 4.75rem);
+  align-items: center;
+}
+
+.milton-works {
+  margin: 2rem 0 2.25rem;
+  border-top: 1px solid var(--hairline-navy);
+}
+
+.milton-work {
+  display: grid;
+  grid-template-columns: 74px 1fr;
+  gap: 1.25rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--hairline-navy);
+  align-items: baseline;
+}
+
+.milton-work__year {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: var(--antique-gold);
+}
+
+.milton-work__title {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.32rem;
+  color: var(--porcelain);
+  margin: 0 0 0.2rem;
+}
+
+.milton-work__desc {
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: rgba(247, 246, 242, 0.76);
+  margin: 0;
+}
+
+.milton-plates {
+  display: grid;
+  grid-template-columns: 1fr 0.88fr;
+  gap: 1.15rem;
+  align-items: end;
+}
+
+.milton-plates .plate__frame { aspect-ratio: 3 / 4; }
+
+/* LITERARY ARCHIVE GRID */
+.literary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.lit-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--porcelain);
+  border: 1px solid var(--hairline-soft);
+  transition: border-color var(--t-fast) var(--ease-editorial), transform var(--t-base) var(--ease-editorial);
+}
+
+.lit-card:hover {
+  border-color: var(--antique-gold);
+  transform: translateY(-3px);
+}
+
+.lit-card__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--ivory);
+  border-bottom: 1px solid var(--hairline-soft);
+}
+
+.lit-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 700ms var(--ease-editorial);
+}
+
+.lit-card:hover .lit-card__media img { transform: scale(1.035); }
+
+.lit-card__body {
+  padding: 1.5rem 1.5rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.lit-card__era {
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--antique-gold);
+  margin: 0 0 0.5rem;
+}
+
+.lit-card__title {
+  font-family: var(--font-display);
+  font-size: 1.52rem;
+  font-weight: 500;
+  color: var(--midnight-navy);
+  margin: 0 0 0.25rem;
+  line-height: 1.2;
+}
+
+.lit-card__works {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--royal-blue);
+  margin: 0 0 0.85rem;
+}
+
+.lit-card__summary {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.62;
+  color: #555;
+  margin: 0 0 1.25rem;
+  flex: 1;
+}
+
+.lit-card .editorial-link {
+  align-self: flex-start;
+}
+
+@media (min-width: 1025px) {
+  .lit-card:last-child:nth-child(3n+1) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 0.72fr 1.28fr;
+    align-items: center;
+  }
+  .lit-card:last-child:nth-child(3n+1) .lit-card__media {
+    aspect-ratio: 4 / 3;
+    height: 100%;
+    border-bottom: 0;
+    border-right: 1px solid var(--hairline-soft);
+  }
+  .lit-card:last-child:nth-child(3n+1) .lit-card__body {
+    padding: 2.25rem 3rem;
+  }
+}
+
+/* Text-only Author Index (for extended masters — clean, zero repetitive images!) */
+.authors-index {
+  margin-top: 4rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--hairline);
+}
+
+.authors-index__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem 2.25rem;
+  margin-top: 2rem;
+}
+
+.author-entry {
+  padding: 1.15rem 0 1.25rem;
+  border-bottom: 1px solid var(--hairline-soft);
+}
+
+.author-entry__dates {
+  font-family: var(--font-sans);
+  font-size: 0.67rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-grey);
+  margin: 0 0 0.3rem;
+}
+
+.author-entry__name {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  color: var(--midnight-navy);
+  margin: 0 0 0.25rem;
+}
+
+.author-entry__work {
+  font-style: italic;
+  color: var(--royal-blue);
+  font-size: 0.94rem;
+  margin: 0 0 0.5rem;
+}
+
+.author-entry__note {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  line-height: 1.56;
+  color: #5c5c5c;
+  margin: 0 0 0.7rem;
+}
+
+/* EVOLUTION OF ENGLISH — Interactive 4-Era Panel */
+.lang-timeline-wrap {
+  margin-bottom: 2.5rem;
+}
+
+.lang-timeline-wrap img {
+  width: 100%;
+  height: auto;
+}
+
+.lang-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 2.5rem;
+}
+
+.lang-tab {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-right: 1px solid var(--hairline-soft);
+  padding: 1.2rem 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--t-fast) var(--ease-editorial);
+}
+
+.lang-tab:last-child { border-right: 0; }
+.lang-tab:hover { background: var(--ivory); }
+
+.lang-tab.is-active {
+  background: var(--midnight-navy);
+  color: var(--porcelain);
+}
+
+.lang-tab__num {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: var(--antique-gold);
+  margin-bottom: 0.35rem;
+}
+
+.lang-tab__title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--midnight-navy);
+}
+
+.lang-tab.is-active .lang-tab__title { color: var(--porcelain); }
+
+.lang-tab__span {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  color: var(--muted-grey);
+  margin-top: 0.15rem;
+}
+
+.lang-tab.is-active .lang-tab__span { color: rgba(237, 229, 216, 0.76); }
+
+.lang-panel {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+
+.lang-panel__excerpt {
+  background: var(--ivory);
+  border: 1px solid var(--hairline);
+  border-left: 3px solid var(--antique-gold);
+  padding: 1.35rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.lang-panel__excerpt p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.32rem;
+  line-height: 1.52;
+  color: var(--midnight-navy);
+  margin: 0 0 0.55rem;
+}
+
+.lang-panel__excerpt cite {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--muted-grey);
+}
+
+.lang-features {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.lang-features li {
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  padding-left: 1.1rem;
+  position: relative;
+  color: #3f3f3f;
+}
+
+.lang-features li::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  color: var(--antique-gold);
+  font-weight: 700;
+}
+
+.lang-panel .plate__frame {
+  aspect-ratio: auto;
+  background: var(--ivory);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lang-panel .plate__frame img {
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+  object-fit: contain;
+}
+
+/* ARCHITECTURE GALLERY */
+.arch-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.arch-card { grid-column: span 6; }
+.arch-card--wide { grid-column: span 8; }
+.arch-card--narrow { grid-column: span 4; }
+.arch-card .plate__frame { aspect-ratio: 16 / 10; }
+.arch-card--narrow .plate__frame { aspect-ratio: 4 / 5; }
+
+.arch-card__info {
+  padding: 0.9rem 0.25rem 0.2rem;
+}
+
+.arch-card__cat {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--antique-gold);
+  margin: 0 0 0.25rem;
+}
+
+.arch-card__title {
+  font-family: var(--font-display);
+  font-size: 1.42rem;
+  color: var(--midnight-navy);
+  margin: 0 0 0.15rem;
+}
+
+.arch-card__period {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  color: var(--muted-grey);
+  margin: 0 0 0.55rem;
+}
+
+.arch-card__desc {
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: #4f4f4f;
+  margin: 0;
+}
+
+/* HISTORY TIMELINE CARDS */
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+  margin-top: 2.75rem;
+}
+
+.hist-card {
+  background: var(--porcelain);
+  border: 1px solid var(--hairline-soft);
+  padding: 1.6rem 1.6rem 1.7rem;
+  border-top: 2px solid var(--midnight-navy);
+}
+
+.hist-card:nth-child(3n+2) { border-top-color: var(--royal-blue); }
+.hist-card:nth-child(3n) { border-top-color: var(--antique-gold); }
+
+.hist-card__span {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--antique-gold);
+  margin: 0 0 0.45rem;
+}
+
+.hist-card__title {
+  font-family: var(--font-display);
+  font-size: 1.42rem;
+  color: var(--midnight-navy);
+  margin: 0 0 0.6rem;
+}
+
+.hist-card__text {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.62;
+  color: #4c4c4c;
+  margin: 0;
+}
+
+/* TRADITIONS & DAILY LIFE */
+.tradition-note {
+  background: var(--ivory);
+  border-left: 2px solid var(--royal-blue);
+  padding: 1.1rem 1.4rem;
+  margin: 0 auto 2.75rem;
+  max-width: 780px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+.traditions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.trad-card {
+  padding: 1.45rem 0 1.25rem;
+  border-top: 1px solid var(--hairline);
+}
+
+.trad-card__index {
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  letter-spacing: 0.2em;
+  color: var(--antique-gold);
+  margin: 0 0 0.45rem;
+}
+
+.trad-card__title {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  color: var(--midnight-navy);
+  margin: 0 0 0.45rem;
+}
+
+.trad-card__origin {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--royal-blue);
+  margin: 0 0 0.65rem;
+}
+
+.trad-card__desc {
+  font-family: var(--font-sans);
+  font-size: 0.83rem;
+  line-height: 1.6;
+  color: #555;
+  margin: 0;
+}
+
+/* ART GALLERY */
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.85rem;
+}
+
+.art-grid .plate__frame { aspect-ratio: 4 / 3; }
+.art-grid .plate--tall .plate__frame { aspect-ratio: 4 / 5; }
+
+/* MUSIC EXHIBITION */
+.music-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+  margin-top: 4rem;
+  padding-top: 3.5rem;
+  border-top: 1px solid var(--hairline);
+}
+
+.music-list {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.music-item {
+  padding: 1.3rem 0;
+  border-bottom: 1px solid var(--hairline-soft);
+}
+
+.music-item__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.music-item__name {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--midnight-navy);
+  margin: 0;
+}
+
+.music-item__dates {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: var(--antique-gold);
+}
+
+.music-item__role {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: var(--royal-blue);
+  margin: 0.25rem 0 0.5rem;
+}
+
+.music-item__desc {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #505050;
+  margin: 0;
+}
+
+.music-portraits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.15rem;
+}
+
+.music-portraits .plate__frame { aspect-ratio: 3 / 4; }
+
+/* FOOTER / COLOPHON */
+.site-footer {
+  padding: 4.5rem 0 3.5rem;
+  background: var(--ivory);
+  border-top: 1px solid var(--hairline);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.75rem;
+  border-bottom: 1px solid var(--hairline-soft);
+}
+
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  letter-spacing: 0.26em;
+  color: var(--midnight-navy);
+  margin: 0 0 0.45rem;
+}
+
+.footer-sub {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--royal-blue);
+  margin: 0 0 1.1rem;
+}
+
+.footer-col h4 {
+  font-family: var(--font-sans);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted-grey);
+  margin: 0 0 1rem;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.footer-links a {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--charcoal);
+}
+
+.footer-links a:hover { color: var(--royal-blue); }
+
+.footer-bottom {
+  padding-top: 1.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  color: var(--muted-grey);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .prelude,
+  .milton-feature,
+  .lang-panel,
+  .music-layout { grid-template-columns: 1fr; }
+  .literary-grid,
+  .authors-index__grid,
+  .history-grid,
+  .art-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .traditions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .arch-card, .arch-card--wide, .arch-card--narrow { grid-column: span 6; }
+  .arch-card--narrow .plate__frame { aspect-ratio: 16 / 10; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 680px) {
+  .literary-grid,
+  .authors-index__grid,
+  .history-grid,
+  .traditions-grid,
+  .art-grid,
+  .lang-tabs,
+  .music-portraits,
+  .milton-plates,
+  .footer-grid { grid-template-columns: 1fr; }
+  .arch-card, .arch-card--wide, .arch-card--narrow { grid-column: span 12; }
+  .lang-tab { border-right: 0; border-bottom: 1px solid var(--hairline-soft); }
+}

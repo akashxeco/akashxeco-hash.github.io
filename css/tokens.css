@@ -1,0 +1,58 @@
+/* ==========================================================================
+   AUREUM — Design System Tokens
+   The Grand Collection of English Heritage
+   ========================================================================== */
+
+:root {
+  /* Core Palette (Commission Specification) */
+  --porcelain: #FFFFFF;
+  --ivory: #F7F6F2;
+  --midnight-navy: #17263F;
+  --royal-blue: #304D75;
+  --antique-gold: #A68B58;
+  --parchment: #EDE5D8;
+  --charcoal: #202020;
+  --muted-grey: #777777;
+
+  /* Derived Architectural Hairlines & Surfaces */
+  --hairline: #DFD8CB;
+  --hairline-soft: #EDE9E0;
+  --hairline-navy: rgba(255, 255, 255, 0.16);
+  --surface-glass: rgba(255, 255, 255, 0.88);
+  --gold-soft: rgba(166, 139, 88, 0.22);
+  --navy-soft: rgba(23, 38, 63, 0.05);
+
+  /* Typography Stacks */
+  --font-display: 'Cormorant Garamond', 'EB Garamond', Georgia, 'Palatino Linotype', serif;
+  --font-serif: 'EB Garamond', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+
+  /* Editorial Type Scale (fluid clamp for desktop → mobile) */
+  --text-hero: clamp(3.4rem, 8.2vw, 6.8rem);
+  --text-h2: clamp(2.1rem, 3.8vw, 3.25rem);
+  --text-h3: clamp(1.38rem, 2vw, 1.85rem);
+  --text-lead: clamp(1.18rem, 1.65vw, 1.46rem);
+  --text-body: 1.08rem;
+  --text-small: 0.88rem;
+  --text-eyebrow: 0.7rem;
+
+  /* Rhythm & Grid */
+  --container-max: 1240px;
+  --container-narrow: 820px;
+  --container-reading: 68ch;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-pad: clamp(4.5rem, 9vw, 8.5rem);
+  --nav-height: 68px;
+
+  /* Elevation & Restraint */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --shadow-plate: 0 22px 60px rgba(23, 38, 63, 0.07);
+  --shadow-modal: 0 32px 90px rgba(15, 23, 38, 0.26);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 220ms;
+  --t-base: 420ms;
+  --t-slow: 720ms;
+}

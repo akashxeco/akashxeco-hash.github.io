@@ -1,0 +1,208 @@
+/* ==========================================================================
+   AUREUM — Base Editorial Styles & Reset
+   ========================================================================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--porcelain);
+  color: var(--charcoal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-body);
+  line-height: 1.72;
+  color: var(--charcoal);
+  background: var(--porcelain);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--royal-blue);
+  text-decoration: none;
+  transition: color var(--t-fast) var(--ease-editorial);
+}
+
+a:hover {
+  color: var(--midnight-navy);
+}
+
+:focus-visible {
+  outline: 2px solid var(--antique-gold);
+  outline-offset: 3px;
+}
+
+/* Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+.container--narrow {
+  max-width: var(--container-narrow);
+}
+
+/* Editorial Typography Utilities */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--antique-gold);
+  margin: 0 0 1rem;
+}
+
+.eyebrow--muted { color: var(--muted-grey); }
+.eyebrow--royal { color: var(--royal-blue); }
+.eyebrow--light { color: rgba(237, 229, 216, 0.85); }
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+  color: var(--midnight-navy);
+  margin: 0 0 1.25rem;
+}
+
+.section-title--light { color: var(--porcelain); }
+
+.section-intro {
+  font-family: var(--font-serif);
+  font-size: var(--text-lead);
+  line-height: 1.58;
+  color: #3a3a3a;
+  max-width: 62ch;
+  margin: 0;
+}
+
+.section-intro--light { color: rgba(247, 246, 242, 0.86); }
+
+.section-header {
+  max-width: 780px;
+  margin: 0 auto 3.5rem;
+  text-align: center;
+}
+
+.section-header .section-intro {
+  margin-inline: auto;
+}
+
+.section-header--left {
+  margin-inline: 0;
+  text-align: left;
+}
+
+.section-header--left .section-intro {
+  margin-inline: 0;
+}
+
+.section-band {
+  padding-block: var(--section-pad);
+  position: relative;
+}
+
+.section-band--ivory {
+  background: var(--ivory);
+  border-top: 1px solid var(--hairline-soft);
+  border-bottom: 1px solid var(--hairline-soft);
+}
+
+.section-band--parchment {
+  background: #f3eee4;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.section-band--navy {
+  background: var(--midnight-navy);
+  color: var(--porcelain);
+}
+
+/* Ornamental Hairlines */
+.rule-gold {
+  width: 56px;
+  height: 1px;
+  background: var(--antique-gold);
+  border: 0;
+  margin: 1.75rem auto;
+}
+
+.rule-gold--left { margin-inline: 0; }
+
+.svg-divider {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  height: auto;
+}
+
+/* Editorial Skip Link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 0.75rem 1.25rem;
+  background: var(--midnight-navy);
+  color: var(--porcelain);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  z-index: 200;
+}
+
+.skip-link:focus { left: 1rem; top: 1rem; }
+
+/* Subtle Editorial Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--t-slow) var(--ease-editorial), transform var(--t-slow) var(--ease-editorial);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
